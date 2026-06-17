@@ -1,7 +1,7 @@
 # Midnight Skies Dev — Privacy Policy
 
 Studio-wide privacy policy covering all Midnight Skies Dev apps,
-including HearthCraft and any future releases.
+both current and future releases.
 
 A single static `index.html` file. Deployed via Vercel — pushing to
 `main` triggers a deploy. No build step required.
@@ -9,8 +9,9 @@ A single static `index.html` file. Deployed via Vercel — pushing to
 ## Updating
 
 Edit `index.html` and bump the `Effective` date at the top whenever
-the policy changes materially. Add per-app sections at the bottom of
-the file as new apps ship.
+the policy changes materially. The policy is written generically to
+cover all apps; add app-specific notes only if an app's practices
+differ from the studio-wide policy.
 
 ## Contact
 
